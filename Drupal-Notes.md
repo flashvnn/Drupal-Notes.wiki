@@ -35,3 +35,7 @@ Chose: Advanced options
 
 In Custom JavaScript configuration add new line:
 > config.extraPlugins = 'codemirror';//this line used to load codemirror plugin.
+
+Results:
+
+![ckeditor](https://raw2.github.com/flashvnn/Drupal-Notes/master/ckeditor.png)
