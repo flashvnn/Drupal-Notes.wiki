@@ -39,3 +39,7 @@ In Custom JavaScript configuration add new line:
 Results:
 
 ![ckeditor](https://raw2.github.com/flashvnn/Drupal-Notes/master/ckeditor.png)
+
+### .htaccess
+Fix owner problem
+> Change "Options +FollowSymLinks" to "Options +SymLinksIfOwnerMatch"
