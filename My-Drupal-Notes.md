@@ -12,7 +12,7 @@
 >
 > drush sql-cli < ~/my-sql-dump-file-name.sql
 
-**Reset admin password
+**Reset admin password**
 > drush uli
 > drush upwd admin --password="newpassword"
 
