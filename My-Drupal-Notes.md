@@ -14,6 +14,7 @@
 
 **Reset admin password**
 > drush uli
+
 > drush upwd admin --password="newpassword"
 
 ### Redis
