@@ -13,9 +13,7 @@
 > drush sql-cli < ~/my-sql-dump-file-name.sql
 
 **Reset admin password
-> # Get an admin login link
 > drush uli
-> # Set the password for any user
 > drush upwd admin --password="newpassword"
 
 ### Redis
