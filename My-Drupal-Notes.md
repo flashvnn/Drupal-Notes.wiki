@@ -48,3 +48,6 @@ Results:
 ### .htaccess
 Fix owner problem
 > Change "Options +FollowSymLinks" to "Options +SymLinksIfOwnerMatch"
+
+### Import data with Feeds
+Disable Pathauto and others related module before run import
