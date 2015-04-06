@@ -51,3 +51,5 @@ Fix owner problem
 
 ### Import data with Feeds
 Disable Pathauto and others related module before run import
+Disable Search and other Search like Search API...
+Disable Metatag (???)
