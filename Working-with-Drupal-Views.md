@@ -1,6 +1,7 @@
-## Add relationship
+## Add custom relationship
 
-> /**
+```php
+/**
  * Implements hook_views_query_alter().
  */
 function fc_additional_field_views_query_alter(&$view, &$query) {
@@ -15,3 +16,4 @@ function fc_additional_field_views_query_alter(&$view, &$query) {
     $query->add_relationship('fc_additional_field', $join, 'fc_transaction');
   }
 }
+```
